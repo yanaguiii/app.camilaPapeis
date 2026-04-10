@@ -16,25 +16,25 @@ const filters = [
 ]
 
 const products = [
-  { name: 'Color Plus', desc: 'Convites, folders, flyers, cartões de visita, encadernações, capas e artesanato.', grammage: 'Cores: Vermelho, amarelo, azul, verde, rosa, neutro, etc.', formats: '50x66cm, 55x73cm e 66x96cm', tags: ['colorido'], image: '/images/color_plus.png' },
-  { name: 'Cartolina', desc: 'Trabalhos escolares, embalagem, encadernações artísticas, entre outras técnicas.', grammage: '150g a 240g', formats: '50x66cm, 55x73cm e 66x96cm', tags: ['colorido'], image: '/images/cartolina.png' },
-  { name: 'Couchê', desc: 'Cartões de visita, mini cartões, tags, folders, cartazes, pastas, revistas e catálogos.', grammage: '80g, 90g, 120g, 150g, 250g, 300g', formats: 'Diversos', tags: ['grafico'], image: '/images/couche.png' },
-  { name: 'Off-Set', desc: 'Panfletos de rua, miolos de livros, memorandos, receituários, notas fiscais.', grammage: '50 a 300g', formats: 'Diversos', tags: ['offset', 'neutra'], image: '/images/off_set.png' },
-  { name: 'Off-Set Black', desc: 'Revestimentos, embalagens, aceita todos os tipos de impressão.', grammage: '80g, 120g, 180g, 240g e 320g', formats: 'Diversos', tags: ['grafico'], image: '/images/off_set_black.png' },
-  { name: 'Off-Set Bobina', desc: 'Jornais e revistas, catálogos e manuais, livros e apostilas.', grammage: 'Leves: 45 a 60g. Pesadas: até 120g', formats: 'Bobinas', tags: ['offset'], image: '/images/off_set_bobina.png' },
-  { name: 'Kraft', desc: 'Envelopes, sacolas, caixas e também com acabamentos especiais como laminado de alumínio.', grammage: '80 x 120g', formats: 'Diversos', tags: ['flexivel', 'neutra'], image: '/images/kraft.png' },
-  { name: 'Eco Millennium', desc: 'Impressões em geral como cadernos, agendas, blocos, malas diretas.', grammage: '75g e 90g', formats: 'Diversos', tags: ['offset', 'neutra'], image: '/images/eco_millennium.png' },
-  { name: 'Papel Cinza', desc: 'Encadernações, embalagens, artesanato, displays e suportes.', grammage: '300 a 400g, 600 a 800g, e 1100g', formats: 'Diversos', tags: ['rigido', 'neutra'], image: '/images/papel_cinza.png' },
-  { name: 'Papel Paraná', desc: 'Encadernações, artesanato, maquetes, displays, material gráfico, embalagens e cadernos.', grammage: 'Espessura: 1.0 a 1.5mm, 2.0 a 2.5mm, 3.0 a 4.0mm', formats: 'Diversos', tags: ['rigido'], image: '/images/papel_parana.png' },
-  { name: 'Papel Auto Copiativo', desc: 'Obtenção de cópias simultâneas ao original sem necessidade do uso de Superbond.', grammage: '80g, 90g, 120g, 150g, 250g, 300g', formats: 'Diversos', tags: ['duplicacao'], image: '/images/papel_autocopiativo.png' },
-  { name: 'Papel Adesivo', desc: 'Documentos comerciais, formulários, recibos e vouchers.', grammage: '48 a 55g, 55 a 60g, 70 a 80g e 90g', formats: 'Diversos', tags: ['grafico'], image: '/images/papel_adesivo.png' },
-  { name: 'Papel Carbono', desc: 'Documentos manuais, recibos, blocos, formulários comerciais, indústria e artesanato.', grammage: '30 a 80g', formats: 'Diversos', tags: ['duplicacao'], image: '/images/papel_carbono.png' },
-  { name: 'Envelope', desc: 'Cartas, cartões postais, convites, currículos, documentos, publicações e catálogos.', grammage: '75 ou 90g', formats: '72x108mm, 114x162mm ou 14x229mm', tags: ['flexivel'], image: '/images/envelope.png' },
-  { name: 'Papel Cartão AG', desc: 'Capa de blocos, serviços gráficos sem impressão de fotos e serviços artesanais em geral.', grammage: '180g', formats: 'Diversos', tags: ['rigido'], image: '/images/papel_cartao_ag.png' },
-  { name: 'Papel Samagloss', desc: 'Impressos fotográficos, catálogos, brochuras, pôsteres, cartazes, convites.', grammage: '90 a 300g', formats: 'Diversos', tags: ['grafico'], image: '/images/papel_samagloss.png' },
-  { name: 'Papel Superbond', desc: 'Talionários, cadernos, blocos, pedidos, formulários, envelopes, impressos em geral.', grammage: '50 a 75g. Formato: 66x96cm', formats: '66x96cm', tags: ['offset', 'neutra'], image: '/images/papel_superbond.png' },
-  { name: 'Cartão Duplex', desc: 'Embalagens, materiais gráficos, etiquetas e tags.', grammage: '250g, 300g, 350g, 400g e acima', formats: 'Diversos', tags: ['rigido'], image: '/images/cartao_duplex.png' },
-  { name: 'Cartão Triplex', desc: 'Embalagens premium, impressos gráficos, cartões de visita e tags, capas de caderno.', grammage: '250g, 350g, 400g a 450g, 500g e acima', formats: 'Diversos', tags: ['rigido'], image: '/images/cartao_triplex.png' },
+  { name: 'Color Plus', desc: 'Convites, folders, flyers, cartões de visita, encadernações, capas e artesanato.', grammage: 'Cores: Vermelho, amarelo, azul, verde, rosa, neutro, etc.', formats: '50x66cm, 55x73cm e 66x96cm', tags: ['colorido'], image: '/images/products/color_plus.png' },
+  { name: 'Cartolina', desc: 'Trabalhos escolares, embalagem, encadernações artísticas, entre outras técnicas.', grammage: '150g a 240g', formats: '50x66cm, 55x73cm e 66x96cm', tags: ['colorido'], image: '/images/products/cartolina.png' },
+  { name: 'Couchê', desc: 'Cartões de visita, mini cartões, tags, folders, cartazes, pastas, revistas e catálogos.', grammage: '80g, 90g, 120g, 150g, 250g, 300g', formats: 'Diversos', tags: ['grafico'], image: '/images/products/couche.png' },
+  { name: 'Off-Set', desc: 'Panfletos de rua, miolos de livros, memorandos, receituários, notas fiscais.', grammage: '50 a 300g', formats: 'Diversos', tags: ['offset', 'neutra'], image: '/images/products/off_set.png' },
+  { name: 'Off-Set Black', desc: 'Revestimentos, embalagens, aceita todos os tipos de impressão.', grammage: '80g, 120g, 180g, 240g e 320g', formats: 'Diversos', tags: ['grafico'], image: '/images/products/off_set_black.png' },
+  { name: 'Off-Set Bobina', desc: 'Jornais e revistas, catálogos e manuais, livros e apostilas.', grammage: 'Leves: 45 a 60g. Pesadas: até 120g', formats: 'Bobinas', tags: ['offset'], image: '/images/products/off_set_bobina.png' },
+  { name: 'Kraft', desc: 'Envelopes, sacolas, caixas e também com acabamentos especiais como laminado de alumínio.', grammage: '80 x 120g', formats: 'Diversos', tags: ['flexivel', 'neutra'], image: '/images/products/kraft.png' },
+  { name: 'Eco Millennium', desc: 'Impressões em geral como cadernos, agendas, blocos, malas diretas.', grammage: '75g e 90g', formats: 'Diversos', tags: ['offset', 'neutra'], image: '/images/products/eco_millennium.png' },
+  { name: 'Papel Cinza', desc: 'Encadernações, embalagens, artesanato, displays e suportes.', grammage: '300 a 400g, 600 a 800g, e 1100g', formats: 'Diversos', tags: ['rigido', 'neutra'], image: '/images/products/papel_cinza.png' },
+  { name: 'Papel Paraná', desc: 'Encadernações, artesanato, maquetes, displays, material gráfico, embalagens e cadernos.', grammage: 'Espessura: 1.0 a 1.5mm, 2.0 a 2.5mm, 3.0 a 4.0mm', formats: 'Diversos', tags: ['rigido'], image: '/images/products/papel_parana.png' },
+  { name: 'Papel Auto Copiativo', desc: 'Obtenção de cópias simultâneas ao original sem necessidade do uso de Superbond.', grammage: '80g, 90g, 120g, 150g, 250g, 300g', formats: 'Diversos', tags: ['duplicacao'], image: '/images/products/papel_autocopiativo.png' },
+  { name: 'Papel Adesivo', desc: 'Documentos comerciais, formulários, recibos e vouchers.', grammage: '48 a 55g, 55 a 60g, 70 a 80g e 90g', formats: 'Diversos', tags: ['grafico'], image: '/images/products/papel_adesivo.png' },
+  { name: 'Papel Carbono', desc: 'Documentos manuais, recibos, blocos, formulários comerciais, indústria e artesanato.', grammage: '30 a 80g', formats: 'Diversos', tags: ['duplicacao'], image: '/images/products/papel_carbono.png' },
+  { name: 'Envelope', desc: 'Cartas, cartões postais, convites, currículos, documentos, publicações e catálogos.', grammage: '75 ou 90g', formats: '72x108mm, 114x162mm ou 14x229mm', tags: ['flexivel'], image: '/images/products/envelope.png' },
+  { name: 'Papel Cartão AG', desc: 'Capa de blocos, serviços gráficos sem impressão de fotos e serviços artesanais em geral.', grammage: '180g', formats: 'Diversos', tags: ['rigido'], image: '/images/products/papel_cartao_ag.png' },
+  { name: 'Papel Samagloss', desc: 'Impressos fotográficos, catálogos, brochuras, pôsteres, cartazes, convites.', grammage: '90 a 300g', formats: 'Diversos', tags: ['grafico'], image: '/images/products/papel_samagloss.png' },
+  { name: 'Papel Superbond', desc: 'Talionários, cadernos, blocos, pedidos, formulários, envelopes, impressos em geral.', grammage: '50 a 75g. Formato: 66x96cm', formats: '66x96cm', tags: ['offset', 'neutra'], image: '/images/products/papel_superbond.png' },
+  { name: 'Cartão Duplex', desc: 'Embalagens, materiais gráficos, etiquetas e tags.', grammage: '250g, 300g, 350g, 400g e acima', formats: 'Diversos', tags: ['rigido'], image: '/images/products/papel_duplex.png' },
+  { name: 'Cartão Triplex', desc: 'Embalagens premium, impressos gráficos, cartões de visita e tags, capas de caderno.', grammage: '250g, 350g, 400g a 450g, 500g e acima', formats: 'Diversos', tags: ['rigido'], image: '/images/products/papel_triplex.png' },
 ]
 
 const filteredProducts = computed(() => {
@@ -70,8 +70,8 @@ watch(activeFilter, () => {
   <div>
     <!-- Hero -->
     <section class="relative pt-32 pb-16 overflow-hidden">
-      <div class="absolute inset-0 bg-gradient-to-br from-primary-500 to-primary-700" />
-      <div class="absolute inset-0 bg-[url('/images/pattern.svg')] opacity-10" />
+      <div class="absolute inset-0 bg-black" />
+      <div class="absolute inset-0 bg-[url('/images/produtos_hero.png')] bg-cover bg-center opacity-50" />
 
       <div class="container mx-auto px-6 relative z-10 products-hero">
         <div class="py-16 text-center max-w-3xl mx-auto">

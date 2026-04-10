@@ -42,8 +42,8 @@ onMounted(() => {
   <div>
     <!-- Hero Banner -->
     <section class="relative pt-32 pb-8 overflow-hidden">
-      <div class="absolute inset-0 bg-gradient-to-br from-dark-800 via-dark-700 to-amber-900/40" />
-      <div class="absolute inset-0 bg-[url('/images/info-bg.jpg')] bg-cover bg-center opacity-20 mix-blend-overlay" />
+      <div class="absolute inset-0 bg-gradient-to-br from-dark-900 via-dark-700 to-amber-800/40" />
+      <div class="absolute inset-0 bg-[url('/images/info_lamp.png')] bg-cover bg-center opacity-30 mix-blend-overlay" />
 
       <div class="container mx-auto px-6 relative z-10 info-hero">
         <div class="py-16">

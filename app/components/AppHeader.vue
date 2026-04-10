@@ -3,6 +3,9 @@ const route = useRoute()
 const isScrolled = ref(false)
 const isMobileMenuOpen = ref(false)
 
+const pagesWithLightBg = ['/orcamento']
+const darkHeader = computed(() => isScrolled.value || pagesWithLightBg.includes(route.path))
+
 const navLinks = [
   { name: 'Home', path: '/' },
   { name: 'Sobre', path: '/sobre' },
@@ -31,35 +34,22 @@ watch(() => route.path, () => {
   <header
     :class="[
       'fixed top-0 left-0 right-0 z-50 transition-all duration-500',
-      isScrolled
+      darkHeader
         ? 'bg-white/95 backdrop-blur-md shadow-lg py-3'
         : 'bg-transparent py-5'
     ]"
   >
     <div class="container mx-auto px-6 flex items-center justify-between">
       <!-- Logo -->
-      <NuxtLink to="/" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-full bg-primary-500 flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
-          <span class="text-white font-bold text-lg">C</span>
-        </div>
-        <div>
-          <span
-            :class="[
-              'font-display text-xl font-bold transition-colors duration-300',
-              isScrolled ? 'text-gray-900' : 'text-white'
-            ]"
-          >
-            camila
-          </span>
-          <span
-            :class="[
-              'font-display text-xl font-bold transition-colors duration-300',
-              isScrolled ? 'text-primary-500' : 'text-primary-300'
-            ]"
-          >
-            papéis
-          </span>
-        </div>
+      <NuxtLink to="/" class="flex items-center group">
+        <img
+          src="/images/full_logo.png"
+          alt="Camila Papéis"
+          :class="[
+            'h-10 w-auto transition-all duration-300 group-hover:scale-105',
+            darkHeader ? '' : 'brightness-0 invert'
+          ]"
+        >
       </NuxtLink>
 
       <!-- Desktop Navigation -->
@@ -72,7 +62,7 @@ watch(() => route.path, () => {
             'px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 relative',
             isActive(link.path)
               ? 'bg-primary-500 text-white shadow-md shadow-primary-500/30'
-              : isScrolled
+              : darkHeader
                 ? 'text-gray-600 hover:text-primary-600 hover:bg-primary-50'
                 : 'text-white/80 hover:text-white hover:bg-white/10'
           ]"
@@ -89,7 +79,7 @@ watch(() => route.path, () => {
           rel="noopener noreferrer"
           :class="[
             'transition-colors duration-300',
-            isScrolled ? 'text-gray-500 hover:text-primary-500' : 'text-white/80 hover:text-white'
+            darkHeader ? 'text-gray-500 hover:text-primary-500' : 'text-white/80 hover:text-white'
           ]"
         >
           <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -100,7 +90,7 @@ watch(() => route.path, () => {
         <!-- Mobile Menu Button -->
         <button
           class="md:hidden p-2"
-          :class="isScrolled ? 'text-gray-700' : 'text-white'"
+          :class="darkHeader ? 'text-gray-700' : 'text-white'"
           @click="isMobileMenuOpen = !isMobileMenuOpen"
         >
           <svg v-if="!isMobileMenuOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

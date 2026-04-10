@@ -12,17 +12,17 @@ const features = [
   {
     title: 'Atendimento',
     description: 'Atendimento rápido e fácil para todo e qualquer cliente, distribuindo papéis em um piscar de olhos.',
-    image: '/images/estoque.png',
+    image: '/images/atendimento.png',
   },
   {
     title: 'Qualidade',
     description: 'Contendo uma vastidão de produtos, desde papéis mais simples à papéis especiais, sem perder a qualidade.',
-    image: '/images/estoque.png',
+    image: '/images/estoque1.png',
   },
   {
     title: 'Dedicação',
     description: 'Fundada em 1996, com mais de 25 anos no mercado, oferecendo serviços e dicas para sua empresa.',
-    image: '/images/interior_estoque.png',
+    image: '/images/handshake.png',
   },
 ]
 
@@ -63,18 +63,19 @@ onMounted(() => {
     <!-- Hero Section -->
     <section class="relative min-h-screen flex items-center overflow-hidden">
       <!-- Background -->
-      <div class="absolute inset-0 bg-gradient-to-br from-dark-900 via-dark-800 to-primary-900">
+      <div class="absolute inset-0 bg-gradient-to-br from-dark-600 via-primary-300 to-primary-500">
         <img
           src="/images/frente_empresa.png"
           alt="Camila Papéis"
-          class="absolute inset-0 w-full h-full object-cover opacity-30 mix-blend-overlay"
+          class="absolute inset-0 w-full h-full object-cover opacity-75 mix-blend-soft-light"
         >
-        <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 via-transparent to-transparent" />
+        <div class="absolute inset-0 bg-primary-900/30" />
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-900/70 via-transparent to-transparent" />
       </div>
 
       <!-- Decorative elements -->
-      <div class="absolute top-20 right-10 w-72 h-72 bg-primary-500/10 rounded-full blur-3xl" />
-      <div class="absolute bottom-20 left-10 w-96 h-96 bg-primary-500/5 rounded-full blur-3xl" />
+      <div class="absolute top-20 right-10 w-72 h-72 bg-primary-500/20 rounded-full blur-3xl" />
+      <div class="absolute bottom-20 left-10 w-96 h-96 bg-primary-500/10 rounded-full blur-3xl" />
 
       <div class="container mx-auto px-6 relative z-10 py-32">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
@@ -106,7 +107,7 @@ onMounted(() => {
           </div>
 
           <!-- Right Form -->
-          <div class="hero-form bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/10">
+          <div class="hero-form bg-white/4 backdrop-blur-xl rounded-3xl p-8 border border-white/10">
             <h2 class="font-display text-2xl font-bold text-white mb-2">
               Cadastre-se e peça já!
             </h2>
