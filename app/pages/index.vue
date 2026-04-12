@@ -56,7 +56,7 @@ function handleHeroSubmit() {
     + `Telefone: ${form.telefone}\n`
     + `Empresa: ${form.empresa}\n`
     + `Papéis desejados: ${form.papeis}\n\n`
-    + `Especifique os tamanhos desejados:`,
+    + `Especifique abaixo os tamanhos, quantidades e demais detalhes desejados:`,
   )
   window.open(`mailto:camila@camilapapeis.com.br?subject=${subject}&body=${body}`)
 }
@@ -132,19 +132,22 @@ onMounted(() => {
               <input
                 v-model="form.nome"
                 type="text"
-                placeholder="Nome"
+                placeholder="Nome *"
+                required
                 class="w-full px-5 py-3 bg-white/10 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-primary-400 focus:bg-white/15 transition-all duration-300"
               >
               <input
                 v-model="form.email"
                 type="email"
-                placeholder="Email"
+                placeholder="Email *"
+                required
                 class="w-full px-5 py-3 bg-white/10 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-primary-400 focus:bg-white/15 transition-all duration-300"
               >
               <input
                 v-model="form.telefone"
                 type="tel"
-                placeholder="Telefone"
+                placeholder="Telefone *"
+                required
                 class="w-full px-5 py-3 bg-white/10 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-primary-400 focus:bg-white/15 transition-all duration-300"
               >
               <input

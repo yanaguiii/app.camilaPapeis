@@ -115,7 +115,7 @@ const contactInfo = [
 
       <div class="mt-6 pt-6 border-t border-gray-700/50 text-center">
         <p class="text-xs text-gray-500">
-          Copyright 2017 &copy; Camila | Soluções em tecnologia
+          Copyright 2017–{{ new Date().getFullYear() }} &copy; Camila | Soluções em tecnologia
         </p>
       </div>
     </div>

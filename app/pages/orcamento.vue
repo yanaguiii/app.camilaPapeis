@@ -56,16 +56,19 @@ function handleSubmit() {
           <form class="space-y-6" @submit.prevent="handleSubmit">
             <div class="grid md:grid-cols-2 gap-6">
               <div>
-                <label class="block text-sm font-medium text-gray-700 mb-2">Primeiro nome</label>
+                <label for="nome" class="block text-sm font-medium text-gray-700 mb-2">Primeiro nome <span class="text-red-500">*</span></label>
                 <input
+                  id="nome"
                   v-model="form.nome"
                   type="text"
+                  required
                   class="w-full px-5 py-3.5 bg-gray-50 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:border-primary-400 focus:bg-white focus:ring-2 focus:ring-primary-400/20 transition-all duration-300"
                 >
               </div>
               <div>
-                <label class="block text-sm font-medium text-gray-700 mb-2">Sobrenome</label>
+                <label for="sobrenome" class="block text-sm font-medium text-gray-700 mb-2">Sobrenome</label>
                 <input
+                  id="sobrenome"
                   v-model="form.sobrenome"
                   type="text"
                   class="w-full px-5 py-3.5 bg-gray-50 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:border-primary-400 focus:bg-white focus:ring-2 focus:ring-primary-400/20 transition-all duration-300"
@@ -75,18 +78,22 @@ function handleSubmit() {
 
             <div class="grid md:grid-cols-2 gap-6">
               <div>
-                <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email <span class="text-red-500">*</span></label>
                 <input
+                  id="email"
                   v-model="form.email"
                   type="email"
+                  required
                   class="w-full px-5 py-3.5 bg-gray-50 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:border-primary-400 focus:bg-white focus:ring-2 focus:ring-primary-400/20 transition-all duration-300"
                 >
               </div>
               <div>
-                <label class="block text-sm font-medium text-gray-700 mb-2">Telefone</label>
+                <label for="telefone" class="block text-sm font-medium text-gray-700 mb-2">Telefone <span class="text-red-500">*</span></label>
                 <input
+                  id="telefone"
                   v-model="form.telefone"
                   type="tel"
+                  required
                   class="w-full px-5 py-3.5 bg-gray-50 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:border-primary-400 focus:bg-white focus:ring-2 focus:ring-primary-400/20 transition-all duration-300"
                 >
               </div>
@@ -94,28 +101,33 @@ function handleSubmit() {
 
             <div class="grid md:grid-cols-2 gap-6">
               <div>
-                <label class="block text-sm font-medium text-gray-700 mb-2">Empresa</label>
+                <label for="empresa" class="block text-sm font-medium text-gray-700 mb-2">Empresa</label>
                 <input
+                  id="empresa"
                   v-model="form.empresa"
                   type="text"
                   class="w-full px-5 py-3.5 bg-gray-50 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:border-primary-400 focus:bg-white focus:ring-2 focus:ring-primary-400/20 transition-all duration-300"
                 >
               </div>
               <div>
-                <label class="block text-sm font-medium text-gray-700 mb-2">Papéis desejados</label>
+                <label for="papeis" class="block text-sm font-medium text-gray-700 mb-2">Papéis desejados</label>
                 <input
+                  id="papeis"
                   v-model="form.papeis"
                   type="text"
+                  placeholder="Ex: Couchê, Off-Set, Color Plus..."
                   class="w-full px-5 py-3.5 bg-gray-50 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:border-primary-400 focus:bg-white focus:ring-2 focus:ring-primary-400/20 transition-all duration-300"
                 >
               </div>
             </div>
 
             <div>
-              <label class="block text-sm font-medium text-gray-700 mb-2">Especificações</label>
+              <label for="especificacoes" class="block text-sm font-medium text-gray-700 mb-2">Especificações</label>
               <textarea
+                id="especificacoes"
                 v-model="form.especificacoes"
                 rows="5"
+                placeholder="Ex: tamanho, quantidade, gramatura, acabamento desejado..."
                 class="w-full px-5 py-3.5 bg-gray-50 border border-gray-200 rounded-xl text-gray-900 focus:outline-none focus:border-primary-400 focus:bg-white focus:ring-2 focus:ring-primary-400/20 transition-all duration-300 resize-none"
               />
             </div>

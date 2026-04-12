@@ -91,6 +91,8 @@ watch(() => route.path, () => {
         <button
           class="md:hidden p-2"
           :class="darkHeader ? 'text-gray-700' : 'text-white'"
+          :aria-label="isMobileMenuOpen ? 'Fechar menu' : 'Abrir menu'"
+          :aria-expanded="isMobileMenuOpen"
           @click="isMobileMenuOpen = !isMobileMenuOpen"
         >
           <svg v-if="!isMobileMenuOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

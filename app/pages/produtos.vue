@@ -135,7 +135,7 @@ function setFilter(id: string) {
                 <div class="h-40 bg-gray-100 relative overflow-hidden">
                   <img
                     :src="product.image"
-                    :alt="product.name"
+                    :alt="`${product.name} — ${product.desc}`"
                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   >
                   <div class="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-all duration-500" />
