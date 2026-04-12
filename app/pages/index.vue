@@ -6,6 +6,7 @@ const form = reactive({
   email: '',
   telefone: '',
   empresa: '',
+  papeis: '',
 })
 
 const features = [
@@ -46,6 +47,19 @@ function useReveal() {
 }
 
 useReveal()
+
+function handleHeroSubmit() {
+  const subject = encodeURIComponent('Cadastro de Pedido - Camila Papéis')
+  const body = encodeURIComponent(
+    `Nome: ${form.nome}\n`
+    + `Email: ${form.email}\n`
+    + `Telefone: ${form.telefone}\n`
+    + `Empresa: ${form.empresa}\n`
+    + `Papéis desejados: ${form.papeis}\n\n`
+    + `Especifique os tamanhos desejados:`,
+  )
+  window.open(`mailto:camila@camilapapeis.com.br?subject=${subject}&body=${body}`)
+}
 
 onMounted(() => {
   // Hero animation (runs immediately, no scroll needed)
@@ -109,12 +123,12 @@ onMounted(() => {
           <!-- Right Form -->
           <div class="hero-form bg-white/4 backdrop-blur-xl rounded-3xl p-8 border border-white/10">
             <h2 class="font-display text-2xl font-bold text-white mb-2">
-              Cadastre-se e peça já!
+              Cadastre seu pedido já!
             </h2>
             <p class="text-white/60 text-sm mb-6">
-              Preencha seus dados e receba ofertas exclusivas
+              Preencha seus dados e solicite seus papéis.
             </p>
-            <form class="space-y-4" @submit.prevent>
+            <form class="space-y-4" @submit.prevent="handleHeroSubmit">
               <input
                 v-model="form.nome"
                 type="text"
@@ -139,11 +153,17 @@ onMounted(() => {
                 placeholder="Empresa"
                 class="w-full px-5 py-3 bg-white/10 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-primary-400 focus:bg-white/15 transition-all duration-300"
               >
+              <input
+                v-model="form.papeis"
+                type="text"
+                placeholder="Papéis desejados"
+                class="w-full px-5 py-3 bg-white/10 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-primary-400 focus:bg-white/15 transition-all duration-300"
+              >
               <button
                 type="submit"
                 class="w-full py-4 bg-primary-500 text-white rounded-xl font-semibold hover:bg-primary-600 transition-all duration-300 hover:shadow-lg hover:shadow-primary-500/30 hover:-translate-y-0.5 active:translate-y-0"
               >
-                CADASTRE-SE
+                ENVIAR
               </button>
             </form>
           </div>

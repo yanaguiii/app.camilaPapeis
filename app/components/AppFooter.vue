@@ -7,8 +7,8 @@ const navLinks = [
 ]
 
 const contactInfo = [
-  { label: 'Endereço', value: 'Rua Tamaindé, 1519 –\nVila Nova Manchester, São Paulo' },
-  { label: 'Telefone', value: '(11) 2090-2751\n0800-0157788' },
+  { label: 'Endereço', value: 'Rua Tamaindé, 1519 –\nVila Nova Manchester, São Paulo', maps: 'https://www.google.com/maps/search/?api=1&query=Rua+Tamaind%C3%A9+1519+Vila+Nova+Manchester+São+Paulo' },
+  { label: 'Telefone', value: '(11) 2090-2751\n0800-0157788', whatsapp: 'https://wa.me/551120902751' },
   { label: 'Email', value: 'camila@camilapapeis.com.br' },
   { label: 'Instagram', value: '@camilapapeis' },
 ]
@@ -31,7 +31,26 @@ const contactInfo = [
             <h4 class="text-primary-400 font-semibold text-sm tracking-widest uppercase mb-3">
               {{ info.label }}
             </h4>
-            <p class="text-gray-300 text-sm whitespace-pre-line leading-relaxed">
+            <template v-if="info.whatsapp">
+              <a
+                :href="info.whatsapp"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-gray-300 text-sm hover:text-green-400 transition-colors duration-300 underline-offset-2 hover:underline"
+              >
+                {{ info.value.split('\n')[0] }}
+              </a>
+              <br>
+              <span class="text-gray-300 text-sm">{{ info.value.split('\n')[1] }}</span>
+            </template>
+            <a
+              v-else-if="info.maps"
+              :href="info.maps"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-gray-300 text-sm whitespace-pre-line leading-relaxed hover:text-primary-400 transition-colors duration-300 underline-offset-2 hover:underline"
+            >{{ info.value }}</a>
+            <p v-else class="text-gray-300 text-sm whitespace-pre-line leading-relaxed">
               {{ info.value }}
             </p>
           </div>
