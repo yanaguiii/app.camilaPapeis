@@ -11,14 +11,19 @@ const form = reactive({
   especificacoes: '',
 })
 
+const showToast = ref(false)
+
 onMounted(() => {
-  gsap.from('.form-container', {
-    y: 40,
-    opacity: 0,
-    duration: 0.8,
-    ease: 'power3.out',
-    delay: 0.2,
-  })
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  if (!prefersReducedMotion) {
+    gsap.from('.form-container', {
+      y: 40,
+      opacity: 0,
+      duration: 0.8,
+      ease: 'power3.out',
+      delay: 0.2,
+    })
+  }
 })
 
 function handleSubmit() {
@@ -32,6 +37,8 @@ function handleSubmit() {
     + `Especificações:\n${form.especificacoes}`,
   )
   window.open(`mailto:camila@camilapapeis.com.br?subject=${subject}&body=${body}`)
+  showToast.value = true
+  setTimeout(() => { showToast.value = false }, 4000)
 }
 </script>
 
@@ -145,4 +152,23 @@ function handleSubmit() {
       </div>
     </section>
   </div>
+
+  <Transition
+    enter-active-class="transition-all duration-300 ease-out"
+    enter-from-class="opacity-0 translate-y-4"
+    enter-to-class="opacity-100 translate-y-0"
+    leave-active-class="transition-all duration-300 ease-in"
+    leave-from-class="opacity-100 translate-y-0"
+    leave-to-class="opacity-0 translate-y-4"
+  >
+    <div
+      v-if="showToast"
+      class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center gap-3 bg-green-500 text-white px-6 py-4 rounded-2xl shadow-xl whitespace-nowrap"
+    >
+      <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+      </svg>
+      <span class="font-medium">Email aberto! Verifique seu cliente de email.</span>
+    </div>
+  </Transition>
 </template>

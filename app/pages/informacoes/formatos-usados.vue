@@ -5,7 +5,22 @@
         <div class="bg-gradient-to-r from-primary-500 to-primary-600 p-4">
           <h3 class="text-lg font-bold text-white text-center">Formatos mais usados</h3>
         </div>
-        <div class="overflow-x-auto">
+        <!-- Cards mobile -->
+        <div class="sm:hidden divide-y divide-gray-100">
+          <div v-for="(row, i) in rows" :key="i" class="px-5 py-4">
+            <p class="text-sm font-bold text-primary-600 mb-2">Formato {{ row.formato }}</p>
+            <div class="flex justify-between text-sm">
+              <span class="text-gray-400">660 × 990:</span>
+              <span class="font-medium text-gray-900">{{ row.size660 }}</span>
+            </div>
+            <div class="flex justify-between text-sm mt-1">
+              <span class="text-gray-400">760 × 1120:</span>
+              <span class="font-medium text-gray-900">{{ row.size760 }}</span>
+            </div>
+          </div>
+        </div>
+        <!-- Tabela desktop -->
+        <div class="hidden sm:block overflow-x-auto">
           <table class="w-full">
             <thead>
               <tr class="bg-gray-50">

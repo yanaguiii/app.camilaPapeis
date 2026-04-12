@@ -6,7 +6,32 @@
         <div class="bg-gradient-to-r from-primary-500 to-primary-600 p-4">
           <h3 class="text-lg font-bold text-white text-center">Papel / 500 folhas</h3>
         </div>
-        <div class="overflow-x-auto">
+        <!-- Cards mobile -->
+        <div class="sm:hidden divide-y divide-gray-100">
+          <div v-for="(row, i) in papelRows" :key="i" class="px-5 py-4">
+            <p class="text-sm font-bold text-primary-600 mb-3">{{ row[0] }} g/m²</p>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">66×96 Cheio</p>
+                <p class="font-semibold text-gray-900">{{ row[1] }}</p>
+              </div>
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">66×96 Teórico</p>
+                <p class="font-semibold text-gray-900">{{ row[2] }}</p>
+              </div>
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">76×112 Cheio</p>
+                <p class="font-semibold text-gray-900">{{ row[3] }}</p>
+              </div>
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">76×112 Teórico</p>
+                <p class="font-semibold text-gray-900">{{ row[4] }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Tabela desktop -->
+        <div class="hidden sm:block overflow-x-auto">
           <table class="w-full">
             <thead>
               <tr class="bg-gray-50">
@@ -40,7 +65,32 @@
         <div class="bg-gradient-to-r from-primary-500 to-primary-600 p-4">
           <h3 class="text-lg font-bold text-white text-center">Cartão Duplex e Triplex / 500 folhas</h3>
         </div>
-        <div class="overflow-x-auto">
+        <!-- Cards mobile -->
+        <div class="sm:hidden divide-y divide-gray-100">
+          <div v-for="(row, i) in cartaoRows" :key="i" class="px-5 py-4">
+            <p class="text-sm font-bold text-primary-600 mb-3">{{ row[0] }} g/m²</p>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">66×96 Cheio</p>
+                <p class="font-semibold text-gray-900">{{ row[1] }}</p>
+              </div>
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">66×96 Teórico</p>
+                <p class="font-semibold text-gray-900">{{ row[2] }}</p>
+              </div>
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">77×113 Cheio</p>
+                <p class="font-semibold text-gray-900">{{ row[3] }}</p>
+              </div>
+              <div v-if="row[4]" class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">77×113 Teórico</p>
+                <p class="font-semibold text-gray-900">{{ row[4] }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Tabela desktop -->
+        <div class="hidden sm:block overflow-x-auto">
           <table class="w-full">
             <thead>
               <tr class="bg-gray-50">
@@ -74,7 +124,32 @@
         <div class="bg-gradient-to-r from-primary-500 to-primary-600 p-4">
           <h3 class="text-lg font-bold text-white text-center">Cartolina / 100 folhas</h3>
         </div>
-        <div class="overflow-x-auto">
+        <!-- Cards mobile -->
+        <div class="sm:hidden divide-y divide-gray-100">
+          <div v-for="(row, i) in cartolinaRows" :key="i" class="px-5 py-4">
+            <p class="text-sm font-bold text-primary-600 mb-3">{{ row[0] }} g/m²</p>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">50×66 Cheio</p>
+                <p class="font-semibold text-gray-900">{{ row[1] }}</p>
+              </div>
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">50×66 Teórico</p>
+                <p class="font-semibold text-gray-900">{{ row[2] }}</p>
+              </div>
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">55×73 Cheio</p>
+                <p class="font-semibold text-gray-900">{{ row[3] }}</p>
+              </div>
+              <div class="bg-gray-50 rounded-lg p-2 text-center">
+                <p class="text-gray-400 mb-1">55×73 Teórico</p>
+                <p class="font-semibold text-gray-900">{{ row[4] }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Tabela desktop -->
+        <div class="hidden sm:block overflow-x-auto">
           <table class="w-full">
             <thead>
               <tr class="bg-gray-50">

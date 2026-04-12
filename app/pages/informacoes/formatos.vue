@@ -5,7 +5,38 @@
         <div class="bg-gradient-to-r from-primary-500 to-primary-600 p-4">
           <h3 class="text-lg font-bold text-white text-center">Formatos padronizados de papel</h3>
         </div>
-        <div class="overflow-x-auto">
+        <!-- Cards mobile -->
+        <div class="sm:hidden p-5 space-y-6">
+          <div>
+            <p class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2">Tipo A (em cm)</p>
+            <div class="space-y-1">
+              <div v-for="row in formatRows.filter(r => r.a_name)" :key="row.a_name" class="flex justify-between bg-gray-50 rounded-xl px-4 py-3 text-sm">
+                <span class="font-medium text-gray-900">{{ row.a_name }}</span>
+                <span class="text-gray-500">{{ row.a_size }}</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2">Tipo B (em cm)</p>
+            <div class="space-y-1">
+              <div v-for="row in formatRows.filter(r => r.b_name)" :key="row.b_name" class="flex justify-between bg-gray-50 rounded-xl px-4 py-3 text-sm">
+                <span class="font-medium text-gray-900">{{ row.b_name }}</span>
+                <span class="text-gray-500">{{ row.b_size }}</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2">Outros (em cm)</p>
+            <div class="space-y-1">
+              <div v-for="row in formatRows.filter(r => r.other_name)" :key="row.other_name" class="flex justify-between bg-gray-50 rounded-xl px-4 py-3 text-sm">
+                <span class="font-medium text-gray-900">{{ row.other_name }}</span>
+                <span class="text-gray-500">{{ row.other_size }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Tabela desktop -->
+        <div class="hidden sm:block overflow-x-auto">
           <table class="w-full">
             <thead>
               <tr class="bg-gray-50">

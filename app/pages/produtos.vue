@@ -44,7 +44,8 @@ const filteredProducts = computed(() => {
 
 onMounted(() => {
   gsap.registerPlugin(ScrollTrigger)
-
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  if (prefersReducedMotion) return
   gsap.from('.products-hero', {
     y: 60,
     opacity: 0,
@@ -55,7 +56,11 @@ onMounted(() => {
 
 function setFilter(id: string) {
   if (id === activeFilter.value) return
-
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  if (prefersReducedMotion) {
+    activeFilter.value = id
+    return
+  }
   gsap.to('.products-grid', {
     opacity: 0,
     duration: 0.25,
