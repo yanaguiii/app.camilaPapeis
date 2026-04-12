@@ -103,11 +103,6 @@
         </div>
       </div>
 
-      <div class="text-center">
-        <button class="px-8 py-3 bg-primary-500 text-white rounded-full font-semibold hover:bg-primary-600 transition-all duration-300 hover:shadow-lg hover:shadow-primary-500/30">
-          Download
-        </button>
-      </div>
     </div>
   </InfoLayout>
 </template>
