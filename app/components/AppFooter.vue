@@ -9,8 +9,8 @@ const navLinks = [
 const contactInfo = [
   { label: 'Endereço', value: 'Rua Tamaindé, 1519 –\nVila Nova Manchester, São Paulo', maps: 'https://www.google.com/maps/search/?api=1&query=Rua+Tamaind%C3%A9+1519+Vila+Nova+Manchester+São+Paulo' },
   { label: 'Telefone', value: '(11) 2090-2751\n0800-0157788', whatsapp: 'https://wa.me/551120902751' },
-  { label: 'Email', value: 'camila@camilapapeis.com.br' },
-  { label: 'Instagram', value: '@camilapapeis' },
+  { label: 'Email', value: 'camila@camilapapeis.com.br', mailto: 'mailto:camila@camilapapeis.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20Or%C3%A7amento%20-%20Camila%20Pap%C3%A9is&body=Nome%3A%20%0AEmail%3A%20%0ATelefone%3A%20%0AEmpresa%3A%20%0APap%C3%A9is%20desejados%3A%20%0A%0AEspecifique%20os%20tamanhos%20desejados%3A' },
+  { label: 'Instagram', value: '@camilapapeis', instagram: 'https://www.instagram.com/camilapapeis' },
 ]
 </script>
 
@@ -49,6 +49,20 @@ const contactInfo = [
               target="_blank"
               rel="noopener noreferrer"
               class="text-gray-300 text-sm whitespace-pre-line leading-relaxed hover:text-primary-400 transition-colors duration-300 underline-offset-2 hover:underline"
+            >{{ info.value }}</a>
+            <a
+              v-else-if="info.mailto"
+              :href="info.mailto"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-gray-300 text-sm hover:text-primary-400 transition-colors duration-300 underline-offset-2 hover:underline"
+            >{{ info.value }}</a>
+            <a
+              v-else-if="info.instagram"
+              :href="info.instagram"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-gray-300 text-sm hover:text-primary-400 transition-colors duration-300 underline-offset-2 hover:underline"
             >{{ info.value }}</a>
             <p v-else class="text-gray-300 text-sm whitespace-pre-line leading-relaxed">
               {{ info.value }}
