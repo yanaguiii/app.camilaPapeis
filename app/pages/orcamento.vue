@@ -22,8 +22,16 @@ onMounted(() => {
 })
 
 function handleSubmit() {
-  // TODO: implement form submission
-  alert('Pedido enviado com sucesso!')
+  const subject = encodeURIComponent('Solicitação de Orçamento - Camila Papéis')
+  const body = encodeURIComponent(
+    `Nome: ${form.nome} ${form.sobrenome}\n`
+    + `Email: ${form.email}\n`
+    + `Telefone: ${form.telefone}\n`
+    + `Empresa: ${form.empresa}\n`
+    + `Papéis desejados: ${form.papeis}\n\n`
+    + `Especificações:\n${form.especificacoes}`,
+  )
+  window.open(`mailto:camila@camilapapeis.com.br?subject=${subject}&body=${body}`)
 }
 </script>
 
